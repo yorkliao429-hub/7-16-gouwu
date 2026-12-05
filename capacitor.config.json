@@ -1,0 +1,8 @@
+{
+  "appId": "com.qinghe.propapp",
+  "appName": "拾物生活",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}

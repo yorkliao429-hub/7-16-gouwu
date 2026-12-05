@@ -1,0 +1,25 @@
+{
+  "name": "qinghe-prop-payment-app",
+  "version": "1.0.4",
+  "private": true,
+  "description": "Offline-first fictional shopping checkout and bank app prop for film production",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node scripts/check-project.mjs",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:strip-permissions": "node scripts/strip-network-permission.mjs",
+    "android:debug": "npx cap sync android && npm run android:strip-permissions && cd android && ./gradlew --no-daemon assembleDebug",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.0.0",
+    "@capacitor/core": "9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.0.0"
+  }
+}
