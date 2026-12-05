@@ -1,6 +1,8 @@
 const app = document.getElementById("app");
 const toastNode = document.getElementById("toast");
 
+const ORDER_NUMBER = "SW-7318-4062"; // 固定道具订单号：不包含日期或时间字段
+
 const state = {
   screen: "checkout",
   selectedCard: "3417",
@@ -176,7 +178,7 @@ function screenCashier() {
         <section class="cashier-amount">
           <div class="muted">向「拾物商城」付款</div>
           <div class="amount-value"><small>¥</small>268.00</div>
-          <div class="cashier-order">订单金额 · 订单号 XS202612050028</div>
+          <div class="cashier-order">订单金额 · 订单号 ${ORDER_NUMBER}</div>
         </section>
 
         <section class="cashier-method-card">
@@ -287,7 +289,7 @@ function screenPaymentDetails() {
         <section class="detail-panel">
           <div class="detail-main-amount">¥268.00</div>
           <div class="detail-row"><span>收款商户</span><strong>拾物商城</strong></div>
-          <div class="detail-row"><span>订单编号</span><strong>XS202612050028</strong></div>
+          <div class="detail-row"><span>订单编号</span><strong>${ORDER_NUMBER}</strong></div>
           <div class="detail-row"><span>付款方式</span><strong>${card.fullName}</strong></div>
           <div class="detail-row"><span>银行卡号</span><strong>**** **** **** ${card.tail}</strong></div>
           <div class="detail-row"><span>支付渠道</span><strong>银行卡快捷支付</strong></div>
